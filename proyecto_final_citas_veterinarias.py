@@ -1,10 +1,10 @@
 # PROYECTO FINAL 3 - CITAS VETERINARIAS
 # Estudiante: Sharid Liceth Artehaga
 
-nombres = ["moro", "lulu", "kiki","lio", "canservero", "ikaro", "luz", "Canela", "mononoke", "Toby", "Pelusa"]
-especies = ["perro", "vaca", "cuy" , "gato", "tortuga", "conejo", "loro", "raton", "gallo", "pez", "hámster"]
-responsables = ["Ana Gómez", "Carlos Ruiz", "Laura Pérez", "Pedro López", "Sofía Torres",
-                "Andrés Mejía", "Valentina Rojas", "camila muñoz" ,"sebastian Castaño", "Camila Díaz", "Daniela Ríos"]
+nombres = ["moro", "lulu", "lili","lio", "canservero", "Ikaro", "luz", "Canela", "mononoke", "Toby", "Pelusa"]
+especies = ["perro", "vaca", "cuy","gato", "tortuga", "conejo", "loro", "raton", "gallo", "pez", "hámster"]
+responsables = ["Ana Gómez", "Carlos Ruiz", "Laura Pérez", "Pedro López", "maria Torres",
+                "Andrés Mejía", "Valentina Rojas", "camilo muñoz" ,"sebastian Castaño", "Camila Díaz", "Daniela Ríos"]
 
 
 servicios = ["Consulta", "Vacunación", "Baño"]
