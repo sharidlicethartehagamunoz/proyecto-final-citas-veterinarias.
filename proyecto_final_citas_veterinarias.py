@@ -1,9 +1,9 @@
 # PROYECTO FINAL 3 - CITAS VETERINARIAS
 # Estudiante: Sharid Liceth Artehaga
 
-nombres = ["moro", "lulu", "lili","lio", "canservero", "Ikaro", "luz", "Canela", "mononoke", "Toby", "Pelusa"]
-especies = ["perro", "vaca", "cuy","gato", "tortuga", "conejo", "loro", "raton", "gallo", "pez", "hámster"]
-responsables = ["Ana Gómez", "Carlos Ruiz", "Laura Pérez", "Pedro López", "maria Torres",
+nombres = ["moro", "marni", "totoro","lio", "Ikaro", "luz", "Canela", "mononoke", "Toby", "Pelusa"]
+especies = ["perro", "vaca","gato", "tortuga", "conejo", "loro", "raton", "gallo", "pez", "hámster"]
+responsables = ["Ana Gómez", "Carlos Ruiz", "Pedro López", "maria Torres",
                 "Andrés Mejía", "Valentina Rojas", "camilo muñoz" ,"sebastian Castaño", "Camila Díaz", "Daniela Ríos"]
 
 
@@ -13,6 +13,7 @@ precios = [45000, 60000, 35000]
 horarios = ["8:00", "9:00", "10:00", "11:00"]
 cita_mascota = ["", "", "", ""]
 cita_servicio = [-1, -1, -1, -1]
+
 cita_adicional = [0.0, 0.0, 0.0, 0.0]
 
 
@@ -415,4 +416,4 @@ while opcion != 8:
         mostrar_resumen()
         pausa()
     else:
-        print("\nGracias por usar el sistema. ¡Hasta pronto!")
+        print("\nGracias por usar el sistema. ¡vuelve pronto!")
